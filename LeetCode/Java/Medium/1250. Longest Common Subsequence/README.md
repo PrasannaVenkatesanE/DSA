@@ -8,8 +8,8 @@
 String, Dynamic Programming, Longest Common Subsequence
 
 ### 🚀 Performance
-- **Runtime:** 45 ms
-- **Memory:** 56.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
